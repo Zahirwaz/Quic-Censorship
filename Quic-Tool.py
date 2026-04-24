@@ -2,7 +2,7 @@ import sys
 import logging
 import warnings
 
-# Suppress aioquic and asyncio stream debug/info/warning messages
+# Suppress aioquic and asyncio stream debug/info/
 logging.getLogger("aioquic").setLevel(logging.ERROR)
 logging.getLogger("asyncio").setLevel(logging.ERROR)
 
